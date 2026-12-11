@@ -175,6 +175,7 @@ Campus helper tooling for student detection insights and logistics-style campus 
   <a href="https://www.instagram.com/gautamchourdia17/"><img src="https://img.shields.io/badge/Instagram-%40GAUTAMCHOURDIA17-E1306C?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050b1a" alt="@GAUTAMCHOURDIA17"></a>
   <a href="mailto:gautam.chourdia17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050b1a" alt="Email"></a>
   · <a href="https://github.com/paramgautamai-sys">Alternate GitHub Account</a>
+  · <a href="https://github.com/gautamchourdia17alt">gautamchourdia17alt</a>
 </p>
 
 <p align="center"><i>Turning ideas into real-world solutions — one Param build at a time.</i></p>
