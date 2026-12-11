@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/cinematic-intro.svg" alt="Gautam Chourdia cinematic interface — Student Developer, AI and Full-Stack Developer, Param AI" width="100%">
-
-<br/>
-
-<img src="./assets/typing.svg" alt="Student Developer · AI and Full-Stack Developer · Open Source Enthusiast · Building the Future, One Commit at a Time" width="720">
+<!-- Animated cinematic assembly (SMIL). Static fallback image for reduced-motion / no-SMIL environments. -->
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/cinematic-intro-static.svg">
+  <img src="./assets/cinematic-intro.svg" alt="Gautam Chourdia — cinematic Param OS interface assembling: Student Developer, AI and Full-Stack Developer, featured Param projects and technology stack" width="100%">
+</picture>
 
 </div>
 
@@ -26,10 +26,6 @@ Student developer and AI builder from Goa. I ship real products under **Param AI
 
 <p align="center">
   <img src="./assets/h-quests.svg" alt="MAIN QUESTS: Featured builds" width="640">
-</p>
-
-<p align="center">
-  <img src="./assets/projects-deck.svg" alt="Featured project panels: Param AI, Param OS, CampusPing Goa, JARVIS, Zuvli, GateBuddy" width="100%">
 </p>
 
 <table>
