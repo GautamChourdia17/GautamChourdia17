@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GautamChourdia17 Cinematic Profile Preview</title>
+  <style>
+    body { margin:0; background:#0d1117; color:#e6edf3; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif; }
+    .wrap { max-width:980px; margin:0 auto; padding:16px 12px 48px; }
+    .note { border:1px solid #30363d; background:#161b22; padding:10px 12px; border-radius:8px; margin-bottom:16px; font-size:14px; }
+    .md img { max-width:100%; height:auto; }
+    .md table { width:100%; border-collapse:collapse; }
+    .md td { border:1px solid #30363d; padding:10px; vertical-align:top; }
+    .md a { color:#58a6ff; }
+    .md hr { border:0; border-top:1px solid #30363d; margin:16px 0; }
+    .md p { margin:10px 0; }
+    @media (max-width:640px) {
+      .wrap { padding:12px 8px 40px; }
+      .md td { display:block; width:100% !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="note">Local preview for GautamChourdia17. Resize the window to check mobile image scaling.</div>
+    <div class="md" id="content">Loading…</div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    fetch("./README.md").then(r=>r.text()).then(md=>{
+      document.getElementById("content").innerHTML = marked.parse(md);
+    });
+  </script>
+</body>
+</html>

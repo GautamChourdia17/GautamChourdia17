@@ -63,7 +63,7 @@
       <animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="1.6s" repeatCount="indefinite"/>
     </circle>
     <text x="376" y="160" font-family="Impact,Arial Black,sans-serif" font-size="18" fill="#e2e8f0">ZUVLI</text>
-    <text x="376" y="182" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#60a5fa">PRODUCT BUILD</text>
+    <text x="376" y="182" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#60a5fa">KIDS / SAFE WEB</text>
   </g>
   <g filter="url(#cardShadow)" opacity="0">
     <animate attributeName="opacity" from="0" to="1" begin="0.75s" dur="0.55s" fill="freeze"/>
@@ -75,6 +75,6 @@
       <animate attributeName="opacity" values="1;.4;1" dur="2.4s" begin="1.75s" repeatCount="indefinite"/>
     </circle>
     <text x="686" y="160" font-family="Impact,Arial Black,sans-serif" font-size="18" fill="#e2e8f0">GATEBUDDY</text>
-    <text x="686" y="182" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#818cf8">CAMPUS TOOLS</text>
+    <text x="686" y="182" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#818cf8">FLIGHT / TRAVEL</text>
   </g>
 </svg>
