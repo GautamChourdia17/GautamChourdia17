@@ -30,20 +30,18 @@ Student developer and AI builder from Goa. I ship real products under **Param AI
 
 **Param AI**<br>
 AI assistants and learning tools under the Param brand — including private Dify-powered experiments and coding studio builds.<br><br>
-<a href="https://github.com/GautamChourdia17/Param-ai"><img src="https://img.shields.io/badge/GitHub-Param%20AI-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Param AI on GitHub"></a>
-<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Python"></a>
-<a href="https://react.dev"><img src="https://img.shields.io/badge/React-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="React"></a>
-<a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-a78bfa?style=flat-square&labelColor=050b1a&color=a78bfa" alt="Supabase"></a>
+<img src="https://img.shields.io/badge/Focus-AI%20Assistants-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="AI Assistants">
+<img src="https://img.shields.io/badge/Stack-Python%20%2B%20React-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Python + React">
+<img src="https://img.shields.io/badge/Data-Supabase-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Supabase">
 
 </td>
 <td width="50%" valign="top">
 
 **Param OS**<br>
 Systems and interface experiments exploring desktop-like web experiences and product shells for Param tools.<br><br>
-<a href="https://paramos.netlify.app/"><img src="https://img.shields.io/badge/Live-Param%20OS-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Param OS live"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="JavaScript"></a>
-<a href="https://react.dev"><img src="https://img.shields.io/badge/React-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="React"></a>
-<a href="https://vite.dev"><img src="https://img.shields.io/badge/Vite-a78bfa?style=flat-square&labelColor=050b1a&color=a78bfa" alt="Vite"></a>
+<img src="https://img.shields.io/badge/Focus-Systems%20%2B%20UI-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Systems + UI">
+<img src="https://img.shields.io/badge/Stack-JavaScript%20%2B%20React-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="JavaScript + React">
+<img src="https://img.shields.io/badge/Tooling-Vite-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Vite">
 
 </td>
 </tr>
@@ -81,9 +79,9 @@ Product experiment in the Param project lineup — a focused build aimed at ship
 
 **GateBuddy**<br>
 Campus helper tooling for student detection insights and logistics-style campus workflows.<br><br>
-<a href="https://gatebuddy.netlify.app/"><img src="https://img.shields.io/badge/Live-GateBuddy-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="GateBuddy live"></a>
-<img src="https://img.shields.io/badge/Domain-Campus-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Campus">
-<img src="https://img.shields.io/badge/Dashboard-Insights-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Dashboard Insights">
+<img src="https://img.shields.io/badge/Domain-Campus-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Campus">
+<img src="https://img.shields.io/badge/Type-Helper%20tooling-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Helper tooling">
+<img src="https://img.shields.io/badge/Focus-Insights-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Insights">
 
 </td>
 </tr>
@@ -96,8 +94,7 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 <p align="center">
-  <a href="https://paramweb.netlify.app/"><img src="https://img.shields.io/badge/Param%20Web%20Solutions-Cinematic%20digital%20studio-00d4ff?style=for-the-badge&labelColor=050b1a&color=00d4ff" alt="Param Web Solutions"></a>
-  <a href="https://www.paramai.in/"><img src="https://img.shields.io/badge/ParamAI%20India-Career%20assessment-7c3aed?style=for-the-badge&labelColor=050b1a&color=7c3aed" alt="ParamAI India"></a>
+  <a href="https://paramweb.netlify.app/"><img src="https://img.shields.io/badge/Website-Param%20Web%20Solutions-00d4ff?style=for-the-badge&labelColor=050b1a&color=00d4ff" alt="Param Web Solutions"></a>
 </p>
 
 ---
@@ -111,20 +108,20 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 **Languages**<br>
-<a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Python"></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://img.shields.io/badge/JavaScript-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="JavaScript"></a>
-<a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="TypeScript"></a>
+<img src="https://img.shields.io/badge/Python-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="TypeScript">
 
 **Frameworks & platforms**<br>
-<a href="https://react.dev"><img src="https://img.shields.io/badge/React-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="React"></a>
-<a href="https://nextjs.org"><img src="https://img.shields.io/badge/Next.js-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Next.js"></a>
-<a href="https://supabase.com"><img src="https://img.shields.io/badge/Supabase-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Supabase"></a>
+<img src="https://img.shields.io/badge/React-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="React">
+<img src="https://img.shields.io/badge/Next.js-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Next.js">
+<img src="https://img.shields.io/badge/Supabase-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Supabase">
 
 **Tools**<br>
-<a href="https://git-scm.com"><img src="https://img.shields.io/badge/Git-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Git"></a>
-<a href="https://github.com"><img src="https://img.shields.io/badge/GitHub-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="GitHub"></a>
-<a href="https://www.docker.com"><img src="https://img.shields.io/badge/Docker-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Docker"></a>
-<a href="https://code.visualstudio.com"><img src="https://img.shields.io/badge/VS%20Code-a78bfa?style=flat-square&labelColor=050b1a&color=a78bfa" alt="VS Code"></a>
+<img src="https://img.shields.io/badge/Git-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="GitHub">
+<img src="https://img.shields.io/badge/Docker-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Docker">
+<img src="https://img.shields.io/badge/VS%20Code-a78bfa?style=flat-square&labelColor=050b1a&color=a78bfa" alt="VS Code">
 
 ---
 
@@ -134,7 +131,6 @@ Campus helper tooling for student detection insights and logistics-style campus 
 
 - **Founded Param Web Solutions** — independent digital studio building websites, AI tools, and interactive experiences
 - **Building Param AI, Param OS & CampusPing Goa** — core product line in active development
-- **ParamAI India live** — AI-powered psychometric career assessment for students
 - **Param Web Solutions live** — cinematic studio presence for Param work
 - **Param AI GitHub experiments** — public and private assistants, including Dify-powered and coding studio builds
 
@@ -161,12 +157,23 @@ Campus helper tooling for student detection insights and logistics-style campus 
 ---
 
 <p align="center">
+  <img src="./assets/h-sponsor.svg" alt="SPONSOR: Parshva Web Solutions" width="640">
+</p>
+
+<p align="center">
+  <a href="https://parshvaweb.com/"><img src="https://img.shields.io/badge/Sponsored%20by-Parshva%20Web%20Solutions-60a5fa?style=for-the-badge&labelColor=050b1a&color=60a5fa" alt="Parshva Web Solutions"></a>
+</p>
+
+---
+
+<p align="center">
   <img src="./assets/h-social.svg" alt="SIGNAL LINK: Find me online" width="640">
 </p>
 
 <p align="center">
   <a href="https://github.com/GautamChourdia17"><img src="https://img.shields.io/badge/GitHub-GautamChourdia17-00d4ff?style=for-the-badge&logo=github&logoColor=white&labelColor=050b1a" alt="GitHub GautamChourdia17"></a>
-  <a href="mailto:aiparam534@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050b1a" alt="Email"></a>
+  <a href="https://www.instagram.com/gautamchourdia17/"><img src="https://img.shields.io/badge/Instagram-%40GAUTAMCHOURDIA17-E1306C?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050b1a" alt="@GAUTAMCHOURDIA17"></a>
+  <a href="mailto:gautam.chourdia17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050b1a" alt="Email"></a>
 </p>
 
 <p align="center"><i>Turning ideas into real-world solutions — one Param build at a time.</i></p>
