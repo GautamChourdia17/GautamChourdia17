@@ -2,11 +2,11 @@
   <defs>
     <linearGradient id="sweep" x1="0" x2="1">
       <stop offset="0" stop-color="#3b82f6" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#00d4ff" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="640" height="56" fill="#050b1a"/>
+  <rect width="640" height="56" fill="#050505"/>
   <rect width="7" height="56" fill="#3b82f6">
     <animate attributeName="height" from="0" to="56" dur="0.45s" fill="freeze"/>
   </rect>
@@ -16,7 +16,7 @@
   </rect>
   <text x="24" y="36" font-family="Impact,Arial Black,sans-serif" font-size="28" fill="#60a5fa">ACHIEVEMENTS</text>
   <text x="618" y="35" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="14" fill="#64748b">// Verified milestones</text>
-  <path d="M634 0V56" stroke="#00d4ff" stroke-width="3">
+  <path d="M634 0V56" stroke="#22d3ee" stroke-width="3">
     <animate attributeName="opacity" values=".3;.9;.3" dur="2.4s" repeatCount="indefinite"/>
   </path>
 </svg>

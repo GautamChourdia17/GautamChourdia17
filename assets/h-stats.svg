@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 56" width="640" height="56" role="img" aria-label="LIVE TELEMETRY: GitHub stats">
   <defs>
     <linearGradient id="sweep" x1="0" x2="1">
-      <stop offset="0" stop-color="#00d4ff" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#00d4ff" stop-opacity=".25"/>
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".25"/>
       <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="640" height="56" fill="#050b1a"/>
-  <rect width="7" height="56" fill="#00d4ff">
+  <rect width="640" height="56" fill="#050505"/>
+  <rect width="7" height="56" fill="#22d3ee">
     <animate attributeName="height" from="0" to="56" dur="0.45s" fill="freeze"/>
   </rect>
   <path d="M7 55H640" stroke="#1e3a5f" stroke-width="2"/>

@@ -1,15 +1,19 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Gautam Chourdia — Student Developer, AI Builder, Full-Stack Developer · Param AI · Goa, India" width="100%">
+<img src="./assets/header.svg" alt="Gautam Chourdia" width="100%">
+
+<br/>
+
+<img src="./assets/typing.svg" alt="Student Developer · AI and Full-Stack Developer · Open Source Enthusiast · Building the Future, One Commit at a Time" width="720">
 
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Student%20Developer-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Student Developer">
-  <img src="https://img.shields.io/badge/AI%20Builder-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="AI Builder">
-  <img src="https://img.shields.io/badge/Full--Stack%20Developer-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Full-Stack Developer">
-  <img src="https://img.shields.io/badge/Goa%2C%20India-a78bfa?style=flat-square&labelColor=050b1a&color=a78bfa" alt="Goa, India">
-  <img src="https://img.shields.io/badge/Brand-Param%20AI-60a5fa?style=flat-square&labelColor=050b1a&color=60a5fa" alt="Param AI">
+  <img src="https://img.shields.io/badge/Student%20Developer-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Student Developer">
+  <img src="https://img.shields.io/badge/AI%20Builder-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="AI Builder">
+  <img src="https://img.shields.io/badge/Full--Stack%20Developer-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Full-Stack Developer">
+  <img src="https://img.shields.io/badge/Goa%2C%20India-93c5fd?style=flat-square&labelColor=050505&color=93c5fd" alt="Goa, India">
+  <img src="https://img.shields.io/badge/Brand-Param%20AI-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Param AI">
 </p>
 
 <p align="center">
@@ -30,18 +34,18 @@ Student developer and AI builder from Goa. I ship real products under **Param AI
 
 **Param AI**<br>
 AI assistants and learning tools under the Param brand — including private Dify-powered experiments and coding studio builds.<br><br>
-<img src="https://img.shields.io/badge/Focus-AI%20Assistants-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="AI Assistants">
-<img src="https://img.shields.io/badge/Stack-Python%20%2B%20React-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Python + React">
-<img src="https://img.shields.io/badge/Data-Supabase-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Supabase">
+<img src="https://img.shields.io/badge/Focus-AI%20Assistants-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="AI Assistants">
+<img src="https://img.shields.io/badge/Stack-Python%20%2B%20React-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="Python + React">
+<img src="https://img.shields.io/badge/Data-Supabase-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Supabase">
 
 </td>
 <td width="50%" valign="top">
 
 **Param OS**<br>
 Systems and interface experiments exploring desktop-like web experiences and product shells for Param tools.<br><br>
-<img src="https://img.shields.io/badge/Focus-Systems%20%2B%20UI-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Systems + UI">
-<img src="https://img.shields.io/badge/Stack-JavaScript%20%2B%20React-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="JavaScript + React">
-<img src="https://img.shields.io/badge/Tooling-Vite-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Vite">
+<img src="https://img.shields.io/badge/Focus-Systems%20%2B%20UI-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Systems + UI">
+<img src="https://img.shields.io/badge/Stack-JavaScript%20%2B%20React-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="JavaScript + React">
+<img src="https://img.shields.io/badge/Tooling-Vite-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Vite">
 
 </td>
 </tr>
@@ -50,18 +54,18 @@ Systems and interface experiments exploring desktop-like web experiences and pro
 
 **CampusPing Goa**<br>
 Campus connectivity project focused on students and institutions in Goa — bridging local campus workflows with modern web tooling.<br><br>
-<img src="https://img.shields.io/badge/Focus-Campus%20%2B%20Goa-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Campus + Goa">
-<img src="https://img.shields.io/badge/Stack-Full--Stack-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Full-Stack">
-<img src="https://img.shields.io/badge/Status-In%20build-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="In build">
+<img src="https://img.shields.io/badge/Focus-Campus%20%2B%20Goa-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Campus + Goa">
+<img src="https://img.shields.io/badge/Stack-Full--Stack-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="Full-Stack">
+<img src="https://img.shields.io/badge/Status-In%20build-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="In build">
 
 </td>
 <td width="50%" valign="top">
 
 **JARVIS**<br>
 Personal AI assistant project for everyday automation, chat workflows, and hands-on LLM experimentation.<br><br>
-<img src="https://img.shields.io/badge/Type-AI%20Assistant-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="AI Assistant">
-<img src="https://img.shields.io/badge/Focus-Automation-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Automation">
-<img src="https://img.shields.io/badge/Focus-LLM%20experiments-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="LLM experiments">
+<img src="https://img.shields.io/badge/Type-AI%20Assistant-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="AI Assistant">
+<img src="https://img.shields.io/badge/Focus-Automation-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="Automation">
+<img src="https://img.shields.io/badge/Focus-LLM%20experiments-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="LLM experiments">
 
 </td>
 </tr>
@@ -70,18 +74,18 @@ Personal AI assistant project for everyday automation, chat workflows, and hands
 
 **Zuvli**<br>
 Product experiment in the Param project lineup — a focused build aimed at shipping a polished user experience.<br><br>
-<img src="https://img.shields.io/badge/Type-Product%20experiment-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Product experiment">
-<img src="https://img.shields.io/badge/Brand-Param-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Param">
-<img src="https://img.shields.io/badge/Status-Active%20build-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Active build">
+<img src="https://img.shields.io/badge/Type-Product%20experiment-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Product experiment">
+<img src="https://img.shields.io/badge/Brand-Param-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="Param">
+<img src="https://img.shields.io/badge/Status-Active%20build-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Active build">
 
 </td>
 <td width="50%" valign="top">
 
 **GateBuddy**<br>
 Campus helper tooling for student detection insights and logistics-style campus workflows.<br><br>
-<img src="https://img.shields.io/badge/Domain-Campus-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Campus">
-<img src="https://img.shields.io/badge/Type-Helper%20tooling-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Helper tooling">
-<img src="https://img.shields.io/badge/Focus-Insights-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Insights">
+<img src="https://img.shields.io/badge/Domain-Campus-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Campus">
+<img src="https://img.shields.io/badge/Type-Helper%20tooling-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="Helper tooling">
+<img src="https://img.shields.io/badge/Focus-Insights-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Insights">
 
 </td>
 </tr>
@@ -94,7 +98,7 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 <p align="center">
-  <a href="https://paramweb.netlify.app/"><img src="https://img.shields.io/badge/Website-Param%20Web%20Solutions-00d4ff?style=for-the-badge&labelColor=050b1a&color=00d4ff" alt="Param Web Solutions"></a>
+  <a href="https://paramweb.netlify.app/"><img src="https://img.shields.io/badge/Website-Param%20Web%20Solutions-22d3ee?style=for-the-badge&labelColor=050505&color=22d3ee" alt="Param Web Solutions"></a>
 </p>
 
 ---
@@ -108,20 +112,20 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 **Languages**<br>
-<img src="https://img.shields.io/badge/Python-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Python">
-<img src="https://img.shields.io/badge/JavaScript-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="JavaScript">
-<img src="https://img.shields.io/badge/TypeScript-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="TypeScript">
+<img src="https://img.shields.io/badge/Python-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="JavaScript">
+<img src="https://img.shields.io/badge/TypeScript-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="TypeScript">
 
 **Frameworks & platforms**<br>
-<img src="https://img.shields.io/badge/React-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="React">
-<img src="https://img.shields.io/badge/Next.js-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="Next.js">
-<img src="https://img.shields.io/badge/Supabase-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Supabase">
+<img src="https://img.shields.io/badge/React-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="React">
+<img src="https://img.shields.io/badge/Next.js-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="Next.js">
+<img src="https://img.shields.io/badge/Supabase-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Supabase">
 
 **Tools**<br>
-<img src="https://img.shields.io/badge/Git-00d4ff?style=flat-square&labelColor=050b1a&color=00d4ff" alt="Git">
-<img src="https://img.shields.io/badge/GitHub-3b82f6?style=flat-square&labelColor=050b1a&color=3b82f6" alt="GitHub">
-<img src="https://img.shields.io/badge/Docker-7c3aed?style=flat-square&labelColor=050b1a&color=7c3aed" alt="Docker">
-<img src="https://img.shields.io/badge/VS%20Code-a78bfa?style=flat-square&labelColor=050b1a&color=a78bfa" alt="VS Code">
+<img src="https://img.shields.io/badge/Git-22d3ee?style=flat-square&labelColor=050505&color=22d3ee" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-3b82f6?style=flat-square&labelColor=050505&color=3b82f6" alt="GitHub">
+<img src="https://img.shields.io/badge/Docker-60a5fa?style=flat-square&labelColor=050505&color=60a5fa" alt="Docker">
+<img src="https://img.shields.io/badge/VS%20Code-93c5fd?style=flat-square&labelColor=050505&color=93c5fd" alt="VS Code">
 
 ---
 
@@ -141,17 +145,25 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-five-phi.vercel.app/api?username=GautamChourdia17&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=050b1a&title_color=00d4ff&icon_color=7c3aed&text_color=e2e8f0&ring_color=3b82f6" alt="GautamChourdia17 GitHub stats">
-  <img src="https://github-readme-stats-five-phi.vercel.app/api/top-langs/?username=GautamChourdia17&layout=compact&theme=radical&hide_border=true&bg_color=050b1a&title_color=00d4ff&text_color=e2e8f0" alt="GautamChourdia17 top languages">
+  <img src="https://github-readme-stats-five-phi.vercel.app/api?username=GautamChourdia17&show_icons=true&include_all_commits=true&count_private=true&theme=radical&hide_border=true&bg_color=050505&title_color=22d3ee&icon_color=3b82f6&text_color=e2e8f0&ring_color=22d3ee" alt="GautamChourdia17 GitHub stats">
+  <img src="https://github-readme-stats-five-phi.vercel.app/api/top-langs/?username=GautamChourdia17&layout=compact&theme=radical&hide_border=true&bg_color=050505&title_color=22d3ee&text_color=e2e8f0" alt="GautamChourdia17 top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=GautamChourdia17&theme=radical&hide_border=true&background=050b1a&ring=00d4ff&fire=7c3aed&currStreakLabel=60a5fa" alt="GautamChourdia17 contribution streak">
+  <img src="https://streak-stats.demolab.com/?user=GautamChourdia17&theme=radical&hide_border=true&background=050505&ring=22d3ee&fire=3b82f6&currStreakLabel=60a5fa" alt="GautamChourdia17 contribution streak">
 </p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=GautamChourdia17&theme=radical" alt="GautamChourdia17 productive time">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=GautamChourdia17&theme=radical" alt="GautamChourdia17 repos per language">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GautamChourdia17/GautamChourdia17/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GautamChourdia17/GautamChourdia17/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake animation for GautamChourdia17" src="https://raw.githubusercontent.com/GautamChourdia17/GautamChourdia17/output/github-contribution-grid-snake.svg" width="100%">
+  </picture>
 </p>
 
 ---
@@ -161,7 +173,7 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 <p align="center">
-  <a href="https://parshvaweb.com/"><img src="https://img.shields.io/badge/Sponsored%20by-Parshva%20Web%20Solutions-60a5fa?style=for-the-badge&labelColor=050b1a&color=60a5fa" alt="Parshva Web Solutions"></a>
+  <a href="https://parshvaweb.com/"><img src="https://img.shields.io/badge/Sponsored%20by-Parshva%20Web%20Solutions-3b82f6?style=for-the-badge&labelColor=050505&color=3b82f6" alt="Parshva Web Solutions"></a>
 </p>
 
 ---
@@ -171,11 +183,13 @@ Campus helper tooling for student detection insights and logistics-style campus 
 </p>
 
 <p align="center">
-  <a href="https://github.com/GautamChourdia17"><img src="https://img.shields.io/badge/GitHub-GautamChourdia17-00d4ff?style=for-the-badge&logo=github&logoColor=white&labelColor=050b1a" alt="GitHub GautamChourdia17"></a>
-  <a href="https://www.instagram.com/gautamchourdia17/"><img src="https://img.shields.io/badge/Instagram-%40GAUTAMCHOURDIA17-E1306C?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050b1a" alt="@GAUTAMCHOURDIA17"></a>
-  <a href="mailto:gautam.chourdia17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-7c3aed?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050b1a" alt="Email"></a>
+  <a href="https://github.com/GautamChourdia17"><img src="https://img.shields.io/badge/GitHub-GautamChourdia17-22d3ee?style=for-the-badge&logo=github&logoColor=white&labelColor=050505" alt="GitHub GautamChourdia17"></a>
+  <a href="https://www.instagram.com/gautamchourdia17/"><img src="https://img.shields.io/badge/Instagram-%40GAUTAMCHOURDIA17-E1306C?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050505" alt="@GAUTAMCHOURDIA17"></a>
+  <a href="mailto:gautam.chourdia17@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-3b82f6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050505" alt="Email"></a>
   · <a href="https://github.com/paramgautamai-sys">Alternate GitHub Account</a>
   · <a href="https://github.com/gautamchourdia17alt">gautamchourdia17alt</a>
 </p>
 
-<p align="center"><i>Turning ideas into real-world solutions — one Param build at a time.</i></p>
+<p align="center">
+  <img src="./assets/footer.svg" alt="Turning ideas into real-world solutions — one Param build at a time." width="100%">
+</p>

@@ -2,22 +2,22 @@
   <defs>
     <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0a1628"/>
-      <stop offset="100%" stop-color="#050b1a"/>
+      <stop offset="100%" stop-color="#050505"/>
     </linearGradient>
     <pattern id="tickEmpty" x="148" width="8" height="14" patternUnits="userSpaceOnUse">
       <rect width="5.5" height="14" fill="#13233d"/>
     </pattern>
     <pattern id="tickBlue" x="148" width="8" height="14" patternUnits="userSpaceOnUse">
-      <rect width="5.5" height="14" fill="#00d4ff"/>
+      <rect width="5.5" height="14" fill="#22d3ee"/>
     </pattern>
     <pattern id="tickViolet" x="148" width="8" height="14" patternUnits="userSpaceOnUse">
-      <rect width="5.5" height="14" fill="#7c3aed"/>
+      <rect width="5.5" height="14" fill="#3b82f6"/>
     </pattern>
     <pattern id="tickSky" x="148" width="8" height="14" patternUnits="userSpaceOnUse">
       <rect width="5.5" height="14" fill="#3b82f6"/>
     </pattern>
     <pattern id="tickLilac" x="148" width="8" height="14" patternUnits="userSpaceOnUse">
-      <rect width="5.5" height="14" fill="#a78bfa"/>
+      <rect width="5.5" height="14" fill="#60a5fa"/>
     </pattern>
     <clipPath id="b0"><rect x="148" y="136" width="0" height="18"><animate attributeName="width" from="0" to="196" begin="0.35s" dur="0.85s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
     <clipPath id="b1"><rect x="148" y="172" width="0" height="18"><animate attributeName="width" from="0" to="188" begin="0.55s" dur="0.85s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect></clipPath>
@@ -27,16 +27,16 @@
 
   <rect width="440" height="300" fill="url(#panel)"/>
   <rect x="1.5" y="1.5" width="437" height="297" fill="none" stroke="#1e3a5f" stroke-width="2"/>
-  <rect width="440" height="4" fill="#00d4ff"/>
-  <rect y="296" width="440" height="4" fill="#7c3aed">
+  <rect width="440" height="4" fill="#22d3ee"/>
+  <rect y="296" width="440" height="4" fill="#3b82f6">
     <animate attributeName="opacity" values="1;.4;1" dur="2.6s" repeatCount="indefinite"/>
   </rect>
   <rect width="5" height="300" fill="#3b82f6"/>
 
   <text x="22" y="40" font-family="Impact,Arial Black,sans-serif" font-size="26" fill="#e2e8f0">OPERATOR // GAUTAM</text>
-  <text x="22" y="66" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#00d4ff">CLASS   Student Developer</text>
+  <text x="22" y="66" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#22d3ee">CLASS   Student Developer</text>
   <text x="22" y="88" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#60a5fa">BUILD   AI · Full-Stack</text>
-  <text x="22" y="110" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#a78bfa">GUILD   Param AI</text>
+  <text x="22" y="110" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#60a5fa">GUILD   Param AI</text>
 
   <!-- decorative note -->
   <text x="418" y="40" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="11" fill="#475569">DEC. BARS</text>
@@ -46,7 +46,7 @@
   <rect x="146" y="136" width="220" height="18" fill="#07101f" stroke="#1e3a5f"/>
   <rect x="148" y="138" width="216" height="14" fill="url(#tickEmpty)"/>
   <g clip-path="url(#b0)"><rect x="148" y="138" width="216" height="14" fill="url(#tickBlue)"/></g>
-  <text x="376" y="150" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#00d4ff" opacity="0">88
+  <text x="376" y="150" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#22d3ee" opacity="0">88
     <animate attributeName="opacity" from="0" to="1" begin="1.1s" dur="0.25s" fill="freeze"/>
   </text>
 
@@ -55,7 +55,7 @@
   <rect x="146" y="172" width="220" height="18" fill="#07101f" stroke="#1e3a5f"/>
   <rect x="148" y="174" width="216" height="14" fill="url(#tickEmpty)"/>
   <g clip-path="url(#b1)"><rect x="148" y="174" width="216" height="14" fill="url(#tickViolet)"/></g>
-  <text x="376" y="186" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#7c3aed" opacity="0">85
+  <text x="376" y="186" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#3b82f6" opacity="0">85
     <animate attributeName="opacity" from="0" to="1" begin="1.3s" dur="0.25s" fill="freeze"/>
   </text>
 
@@ -73,7 +73,7 @@
   <rect x="146" y="244" width="220" height="18" fill="#07101f" stroke="#1e3a5f"/>
   <rect x="148" y="246" width="216" height="14" fill="url(#tickEmpty)"/>
   <g clip-path="url(#b3)"><rect x="148" y="246" width="216" height="14" fill="url(#tickLilac)"/></g>
-  <text x="376" y="258" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#a78bfa" opacity="0">91
+  <text x="376" y="258" font-family="Consolas,Menlo,'Courier New',monospace" font-size="12" fill="#60a5fa" opacity="0">91
     <animate attributeName="opacity" from="0" to="1" begin="1.7s" dur="0.25s" fill="freeze"/>
   </text>
 
