@@ -1,22 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 56" width="640" height="56" role="img" aria-label="MAIN QUESTS: Featured projects">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 56" width="640" height="56" role="img" aria-label="MAIN QUESTS: Featured builds">
   <defs>
-    <linearGradient id="sweep" x1="0" x2="1">
+    <linearGradient id="sw" x1="0" x2="1">
       <stop offset="0" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#3b82f6" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#22d3ee" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect width="640" height="56" fill="#050505"/>
+  <rect width="640" height="56" fill="#020617"/>
   <rect width="7" height="56" fill="#22d3ee">
     <animate attributeName="height" from="0" to="56" dur="0.45s" fill="freeze"/>
   </rect>
+  <rect x="7" y="1" width="625" height="54" fill="none" stroke="#22d3ee" stroke-opacity=".25"/>
   <path d="M7 55H640" stroke="#1e3a5f" stroke-width="2"/>
-  <rect x="-180" width="180" height="56" fill="url(#sweep)">
+  <rect x="-180" width="180" height="56" fill="url(#sw)">
     <animate attributeName="x" values="-180;640;640" keyTimes="0;.4;1" dur="6.5s" repeatCount="indefinite"/>
   </rect>
-  <text x="24" y="36" font-family="Impact,Arial Black,sans-serif" font-size="28" fill="#22d3ee">MAIN QUESTS</text>
-  <text x="618" y="35" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="14" fill="#64748b">// Featured builds</text>
-  <path d="M634 0V56" stroke="#3b82f6" stroke-width="3">
-    <animate attributeName="opacity" values=".3;.9;.3" dur="2.4s" repeatCount="indefinite"/>
-  </path>
+  <text x="24" y="36" font-family="Impact,Arial Black,sans-serif" font-size="26" fill="#22d3ee">MAIN QUESTS</text>
+  <text x="618" y="35" text-anchor="end" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#64748b">// Featured builds</text>
 </svg>

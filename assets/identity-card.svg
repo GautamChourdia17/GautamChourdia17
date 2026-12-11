@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 340" width="460" height="340" role="img" aria-label="Futuristic developer identity card for Gautam Chourdia with decorative Coding, AI, Design and Problem Solving meters">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" x2="1"><stop offset="0%" stop-color="#0891b2"/><stop offset="100%" stop-color="#22d3ee"/></linearGradient>
+    <linearGradient id="m2" x1="0" x2="1"><stop offset="0%" stop-color="#4c1d95"/><stop offset="100%" stop-color="#a78bfa"/></linearGradient>
+    <linearGradient id="m3" x1="0" x2="1"><stop offset="0%" stop-color="#1d4ed8"/><stop offset="100%" stop-color="#60a5fa"/></linearGradient>
+    <linearGradient id="m4" x1="0" x2="1"><stop offset="0%" stop-color="#312e81"/><stop offset="100%" stop-color="#818cf8"/></linearGradient>
+    <filter id="glow"><feDropShadow dx="0" dy="0" stdDeviation="3" flood-color="#22d3ee" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="460" height="340" rx="16" fill="url(#card)" stroke="#22d3ee" stroke-opacity=".55" stroke-width="1.5"/>
+  <rect x="10" y="10" width="440" height="320" rx="12" fill="none" stroke="#7c3aed" stroke-opacity=".35" stroke-dasharray="8 10">
+    <animate attributeName="stroke-dashoffset" values="0;180" dur="16s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="-120" y="0" width="120" height="340" fill="url(#sheen)">
+    <animate attributeName="x" values="-120;480;480" keyTimes="0;.45;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="28" y="48" font-family="Impact,Arial Black,sans-serif" font-size="26" fill="#e2e8f0" filter="url(#glow)">IDENTITY // GAUTAM</text>
+  <text x="28" y="74" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#22d3ee">CLASS  Student Developer</text>
+  <text x="28" y="96" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#60a5fa">BUILD  AI · Full-Stack</text>
+  <text x="28" y="118" font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#a78bfa">GUILD  Param AI · Goa</text>
+
+  <!-- isometric chip -->
+  <g transform="translate(340,46)" filter="url(#glow)">
+    <polygon points="40,0 80,22 40,44 0,22" fill="#0ea5e9" fill-opacity=".25" stroke="#67e8f9"/>
+    <polygon points="0,22 40,44 40,70 0,48" fill="#1e3a8a" fill-opacity=".45" stroke="#3b82f6"/>
+    <polygon points="40,44 80,22 80,48 40,70" fill="#4c1d95" fill-opacity=".4" stroke="#a78bfa"/>
+    <animateTransform attributeName="transform" type="translate" values="340 46;340 40;340 46" dur="3.5s" repeatCount="indefinite"/>
+  </g>
+
+  <g font-family="Consolas,Menlo,'Courier New',monospace" font-size="13" fill="#e2e8f0">
+    <text x="28" y="162">CODING</text>
+    <rect x="168" y="150" width="220" height="16" rx="4" fill="#020617" stroke="#1e3a5f"/>
+    <rect x="170" y="152" width="0" height="12" rx="3" fill="url(#m1)">
+      <animate attributeName="width" from="0" to="196" begin="0.4s" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="400" y="162" fill="#22d3ee" opacity="0">88
+      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.3s" fill="freeze"/>
+    </text>
+    <text x="28" y="198">AI</text>
+    <rect x="168" y="186" width="220" height="16" rx="4" fill="#020617" stroke="#1e3a5f"/>
+    <rect x="170" y="188" width="0" height="12" rx="3" fill="url(#m2)">
+      <animate attributeName="width" from="0" to="188" begin="0.6000000000000001s" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="400" y="198" fill="#a78bfa" opacity="0">85
+      <animate attributeName="opacity" from="0" to="1" begin="1.4s" dur="0.3s" fill="freeze"/>
+    </text>
+    <text x="28" y="234">DESIGN</text>
+    <rect x="168" y="222" width="220" height="16" rx="4" fill="#020617" stroke="#1e3a5f"/>
+    <rect x="170" y="224" width="0" height="12" rx="3" fill="url(#m3)">
+      <animate attributeName="width" from="0" to="164" begin="0.8s" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="400" y="234" fill="#60a5fa" opacity="0">74
+      <animate attributeName="opacity" from="0" to="1" begin="1.6s" dur="0.3s" fill="freeze"/>
+    </text>
+    <text x="28" y="270">PROBLEM SOLVING</text>
+    <rect x="168" y="258" width="220" height="16" rx="4" fill="#020617" stroke="#1e3a5f"/>
+    <rect x="170" y="260" width="0" height="12" rx="3" fill="url(#m4)">
+      <animate attributeName="width" from="0" to="204" begin="1.0s" dur="0.9s" fill="freeze"/>
+    </rect>
+    <text x="400" y="270" fill="#818cf8" opacity="0">91
+      <animate attributeName="opacity" from="0" to="1" begin="1.8s" dur="0.3s" fill="freeze"/>
+    </text>
+  </g>
+  <text x="28" y="312" font-family="Consolas,Menlo,'Courier New',monospace" font-size="11" fill="#64748b">Decorative meters · not verified scores</text>
+  <rect y="336" width="460" height="4" rx="0" fill="#22d3ee" opacity=".7">
+    <animate attributeName="opacity" values=".7;.3;.7" dur="2.8s" repeatCount="indefinite"/>
+  </rect>
+</svg>

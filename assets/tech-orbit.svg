@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" width="640" height="180" role="img" aria-label="Technology orbit visualization">
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="180" fill="#020617"/>
+  <g transform="translate(320,90)">
+    <circle r="36" fill="url(#sun)"/>
+    <circle r="10" fill="#22d3ee"/>
+    <ellipse rx="120" ry="40" fill="none" stroke="#1e3a5f" stroke-width="1"/>
+    <ellipse rx="170" ry="58" fill="none" stroke="#312e81" stroke-width="1"/>
+    <ellipse rx="210" ry="72" fill="none" stroke="#164e63" stroke-width="1" stroke-dasharray="4 6"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="8s" repeatCount="indefinite"/>
+      <g transform="translate(120,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#22d3ee"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#22d3ee">Py</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="25" to="385" dur="9s" repeatCount="indefinite"/>
+      <g transform="translate(-90,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#3b82f6"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#3b82f6">JS</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="-20" to="340" dur="10s" repeatCount="indefinite"/>
+      <g transform="translate(150,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#60a5fa"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#60a5fa">TS</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="-10" to="350" dur="11s" repeatCount="indefinite"/>
+      <g transform="translate(-140,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#a78bfa"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#a78bfa">Rx</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="15" to="375" dur="12s" repeatCount="indefinite"/>
+      <g transform="translate(180,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#67e8f9"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#67e8f9">Nx</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="45" to="405" dur="10s" repeatCount="indefinite"/>
+      <g transform="translate(-40,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#818cf8"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#818cf8">Sb</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="-50" to="310" dur="13s" repeatCount="indefinite"/>
+      <g transform="translate(70,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#38bdf8"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#38bdf8">Git</text>
+      </g>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="20" to="380" dur="14s" repeatCount="indefinite"/>
+      <g transform="translate(-170,0)">
+        <rect x="-18" y="-10" width="36" height="20" rx="6" fill="#0b1220" stroke="#22d3ee"/>
+        <text text-anchor="middle" y="4" font-family="Consolas,Menlo,'Courier New',monospace" font-size="10" fill="#22d3ee">Dk</text>
+      </g>
+    </g>
+  </g>
+</svg>
